@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Link Extractor</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="hero">
+            <div class="brand-mark" aria-hidden="true">MLE</div>
+            <div>
+                <h1>Media Link Extractor</h1>
+                <p id="pageHint">Scan the active tab for downloadable files.</p>
+            </div>
+        </header>
+
+        <section class="toolbar" aria-label="Scanner controls">
+            <button id="extractBtn" class="primary-btn" type="button">
+                <span aria-hidden="true">Scan</span>
+                <span>Page</span>
+            </button>
+            <button id="copyAllBtn" class="ghost-btn" type="button" disabled>Copy links</button>
+        </section>
+
+        <section class="summary" aria-live="polite">
+            <div>
+                <span class="summary-label">Found</span>
+                <strong id="totalCount">0</strong>
+            </div>
+            <div>
+                <span class="summary-label">Page</span>
+                <strong id="pageHost">Current tab</strong>
+            </div>
+        </section>
+
+        <nav id="filters" class="filters" aria-label="Media type filters">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="audio">Audio</button>
+            <button class="filter" type="button" data-filter="video">Video</button>
+            <button class="filter" type="button" data-filter="image">Images</button>
+            <button class="filter" type="button" data-filter="document">Docs</button>
+            <button class="filter" type="button" data-filter="other">Other</button>
+        </nav>
+
+        <section id="results" class="results">
+            <div id="status" class="empty-state">
+                <strong>Ready to scan</strong>
+                <span>Open a webpage, then scan for media and file links.</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="./popup.js" defer></script>
+</body>
+</html>

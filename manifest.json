@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "Media Link Extractor",
+    "version": "1.0",
+    "description": "Scans a webpage and extracts links to audio, video, image, text, and document files.",
+    "permissions": [
+        "activeTab",
+        "downloads",
+        "scripting"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Extract Media Links"
+    },
+    "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    }
+}
